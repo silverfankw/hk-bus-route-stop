@@ -95541,37 +95541,12 @@
         "stop_name_wrap_en": "YUEN LONG PARK",
         "stop_name_zh": "元朗公園"
       },
-      "CA07S19802": {
-        "stop_name_en": "LONG BIN",
-        "stop_name_wrap_en": "LONG BIN",
-        "stop_name_zh": "朗邊"
-      },
-      "CA07S19902": {
-        "stop_name_en": "PING SHAN",
-        "stop_name_wrap_en": "PING SHAN",
-        "stop_name_zh": "屏山"
-      },
       "CA07S20000": {
         "lat": 22.443219,
         "long": 114.014384,
-        "stop_name_en": "LONG BIN",
-        "stop_name_wrap_en": "LONG BIN",
-        "stop_name_zh": "朗邊"
-      },
-      "CA07S20002": {
-        "stop_name_en": "SAN HEI TSUEN",
-        "stop_name_wrap_en": "SAN HEI TSUEN",
-        "stop_name_zh": "新起村"
-      },
-      "CA07S20102": {
-        "stop_name_en": "FUI SHA WAI",
-        "stop_name_wrap_en": "FUI SHA WAI",
-        "stop_name_zh": "灰沙圍"
-      },
-      "CA07S20202": {
-        "stop_name_en": "TAI TAO TSUEN",
-        "stop_name_wrap_en": "TAI TAO TSUEN",
-        "stop_name_zh": "大道村"
+        "stop_name_en": "LONG CHUNG HOUSE LONG TIN COURT",
+        "stop_name_wrap_en": "LONG CHUNG HOUSE|LONG TIN COURT",
+        "stop_name_zh": "朗天苑朗松閣"
       },
       "CA07S20302": {
         "lat": 22.429688,
