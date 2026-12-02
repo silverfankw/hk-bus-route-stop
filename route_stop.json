@@ -63294,8 +63294,8 @@
         "orig_tc": "將軍澳工業邨",
         "route": "290E",
         "service_type": "1",
-        "special_remark_en": "(Via Wong Tai Sin)",
-        "special_remark_tc": "(經黃大仙)",
+        "special_remark_en": "",
+        "special_remark_tc": "",
         "stops": [
           "TS22T09500",
           "CH35E10000",
