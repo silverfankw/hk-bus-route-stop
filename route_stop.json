@@ -6213,6 +6213,34 @@
       },
       {
         "bound": "I",
+        "dest_en": "Tuen Mun Station",
+        "dest_zh": "屯門站",
+        "orig_en": "Castle Peak Hospital",
+        "orig_zh": "青山醫院",
+        "route": "50K",
+        "stops": [
+          "004020",
+          "003257",
+          "003216",
+          "003361"
+        ]
+      },
+      {
+        "bound": "O",
+        "dest_en": "Castle Peak Hospital",
+        "dest_zh": "青山醫院",
+        "orig_en": "Tuen Mun Station",
+        "orig_zh": "屯門站",
+        "route": "50K",
+        "stops": [
+          "003361",
+          "003757",
+          "003265",
+          "004020"
+        ]
+      },
+      {
+        "bound": "I",
         "dest_en": "Ching Tin Estate",
         "dest_zh": "菁田邨",
         "orig_en": "Tuen Mun Station",
@@ -63253,8 +63281,8 @@
         "orig_tc": "荃灣西站",
         "route": "290E",
         "service_type": "1",
-        "special_remark_en": "(Via Pak Shing Kok, LOHAS Park)",
-        "special_remark_tc": "(經百勝角、日出康城)",
+        "special_remark_en": "Route 6 Express Between Tseung Kwan O and Kwai Tsi",
+        "special_remark_tc": "六號幹線特快往來將軍澳及葵青區",
         "stops": [
           "TS24T21000",
           "TA10N10000",
@@ -63266,11 +63294,6 @@
           "KW01S13000",
           "KW18N10000",
           "HI03S10750",
-          "LU05E10000",
-          "LU05E10500",
-          "LU05E13000",
-          "LU05E17000",
-          "WA06S13500",
           "PO19E10000",
           "PO19E10500",
           "PO19E11000",
@@ -63294,8 +63317,8 @@
         "orig_tc": "將軍澳工業邨",
         "route": "290E",
         "service_type": "1",
-        "special_remark_en": "",
-        "special_remark_tc": "",
+        "special_remark_en": "Route 6 Express Between Tseung Kwan O and Kwai Tsi",
+        "special_remark_tc": "六號幹線特快往來將軍澳及葵青區",
         "stops": [
           "TS22T09500",
           "CH35E10000",
@@ -63312,14 +63335,6 @@
           "PO19W09500",
           "PO19W10000",
           "PO19W10500",
-          "LA11W10000",
-          "CH01N09000",
-          "WA06N08000",
-          "LU05W11500",
-          "LU05W15000",
-          "LU05W19000",
-          "LU05W19500",
-          "KW01N11100",
           "KW01N11250",
           "KW01N13000",
           "CA07N13000",
@@ -88242,8 +88257,8 @@
         "stop_name_zh": "長沙灣 (深旺道)"
       },
       "002595": {
-        "stop_name_en": "Lai Kok Estate",
-        "stop_name_zh": "麗閣邨"
+        "stop_name_en": "Lai Tsui Court",
+        "stop_name_zh": "麗翠苑"
       },
       "002596": {
         "stop_name_en": "Cheung Kong Center",
@@ -92676,6 +92691,10 @@
       "004004": {
         "stop_name_en": "Ching Tin Estate",
         "stop_name_zh": "菁田邨"
+      },
+      "004020": {
+        "stop_name_en": "Castle Peak Hospital",
+        "stop_name_zh": "青山醫院"
       }
     },
     "kmb": {
