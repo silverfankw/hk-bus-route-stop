@@ -99783,22 +99783,22 @@
       "CH19W10000": {
         "lat": 22.345076,
         "long": 114.190023,
-        "stop_name_en": "WING YUEN HOUSE CHUK YUEN SOUTH EST",
-        "stop_name_wrap_en": "WING YUEN HOUSE|CHUK YUEN SOUTH EST",
+        "stop_name_en": "WING YUEN HOUSE CHUK YUEN SOUTH ESTATE",
+        "stop_name_wrap_en": "WING YUEN HOUSE|CHUK YUEN SOUTH  ESTATE",
         "stop_name_zh": "竹園南邨榮園樓"
       },
       "CH19W10500": {
         "lat": 22.345145,
         "long": 114.189677,
-        "stop_name_en": "WING YUEN HOUSE CHUK YUEN SOUTH EST",
-        "stop_name_wrap_en": "WING YUEN HOUSE|CHUK YUEN SOUTH EST",
+        "stop_name_en": "WING YUEN HOUSE CHUK YUEN SOUTH ESTATE",
+        "stop_name_wrap_en": "WING YUEN HOUSE|CHUK YUEN SOUTH  ESTATE",
         "stop_name_zh": "竹園南邨榮園樓"
       },
       "CH19W11000": {
         "lat": 22.345066,
         "long": 114.189714,
-        "stop_name_en": "WING YUEN HOUSE CHUK YUEN SOUTH EST",
-        "stop_name_wrap_en": "WING YUEN HOUSE|CHUK YUEN SOUTH EST",
+        "stop_name_en": "WING YUEN HOUSE CHUK YUEN SOUTH ESTATE",
+        "stop_name_wrap_en": "WING YUEN HOUSE|CHUK YUEN SOUTH  ESTATE",
         "stop_name_zh": "竹園南邨榮園樓"
       },
       "CH20E09500": {
@@ -121689,7 +121689,7 @@
         "lat": 22.504379,
         "long": 114.096273,
         "stop_name_en": "PAK SAU ROAD KWU TUNG NORTH COMPLEX",
-        "stop_name_wrap_en": "PAK SAU ROAD|KWU TUNG NORTH>COMPLEX",
+        "stop_name_wrap_en": "PAK SAU ROAD|KWU TUNG NORTH COMPLEX",
         "stop_name_zh": "柏壽路古洞北綜合大樓"
       },
       "PE01W10400": {
@@ -141475,7 +141475,7 @@
         "lat": 22.343226,
         "long": 114.190945,
         "stop_name_en": "PO SIN HOUSE UPPER WONG TAI SIN EST",
-        "stop_name_wrap_en": "PO SIN HOUSE|UPPER WONG TAI SIN EST",
+        "stop_name_wrap_en": "PO SIN HOUSE|UPPER  WONG TAI SIN EST",
         "stop_name_zh": "黃大仙上邨普善樓"
       },
       "WO11E10000": {
