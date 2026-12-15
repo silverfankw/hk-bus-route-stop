@@ -5880,47 +5880,6 @@
         ]
       },
       {
-        "bound": "I",
-        "dest_en": "Kennedy Town",
-        "dest_zh": "堅尼地城",
-        "orig_en": "Wong Chuk Hang",
-        "orig_zh": "黃竹坑",
-        "route": "47P",
-        "stops": [
-          "002223",
-          "002390",
-          "002357",
-          "002358",
-          "002160",
-          "002161",
-          "002162",
-          "002163",
-          "002261",
-          "002328",
-          "002320",
-          "002329",
-          "002321",
-          "002322",
-          "002665",
-          "002330",
-          "002324",
-          "002325",
-          "002332",
-          "002331",
-          "002395",
-          "002306",
-          "002326",
-          "001159",
-          "001160",
-          "001161",
-          "001162",
-          "001163",
-          "001022",
-          "002692",
-          "001081"
-        ]
-      },
-      {
         "bound": "O",
         "dest_en": "Wong Chuk Hang",
         "dest_zh": "黃竹坑",
@@ -6209,34 +6168,6 @@
           "001398",
           "003299",
           "003288"
-        ]
-      },
-      {
-        "bound": "I",
-        "dest_en": "Tuen Mun Station",
-        "dest_zh": "屯門站",
-        "orig_en": "Castle Peak Hospital",
-        "orig_zh": "青山醫院",
-        "route": "50K",
-        "stops": [
-          "004020",
-          "003257",
-          "003216",
-          "003361"
-        ]
-      },
-      {
-        "bound": "O",
-        "dest_en": "Castle Peak Hospital",
-        "dest_zh": "青山醫院",
-        "orig_en": "Tuen Mun Station",
-        "orig_zh": "屯門站",
-        "route": "50K",
-        "stops": [
-          "003361",
-          "003757",
-          "003265",
-          "004020"
         ]
       },
       {
@@ -11812,8 +11743,10 @@
           "001558",
           "001562",
           "001564",
-          "001471",
-          "001606",
+          "001567",
+          "002811",
+          "001482",
+          "001586",
           "003786",
           "002928",
           "002929",
@@ -11844,10 +11777,9 @@
           "002919",
           "002920",
           "003785",
-          "003787",
-          "003826",
-          "003788",
-          "001769",
+          "002862",
+          "001483",
+          "001546",
           "003152",
           "001549",
           "001553",
@@ -79924,231 +79856,6 @@
         ]
       },
       {
-        "bound": "I",
-        "dest_en": "MTR TSUEN WAN WEST STATION",
-        "dest_tc": "港鐵荃灣西站",
-        "orig_en": "WAN CHAI HARBOUR PROMENADE",
-        "orig_tc": "灣仔海濱",
-        "route": "PN1",
-        "service_type": "1",
-        "special_remark_en": "Normal",
-        "special_remark_tc": "",
-        "stops": [
-          "SB15N04250",
-          "SB15N01200",
-          "SB13N10300",
-          "SB15N11810",
-          "SB15N01040",
-          "SB14N10500"
-        ]
-      },
-      {
-        "bound": "O",
-        "dest_en": "WAN CHAI HARBOUR PROMENADE",
-        "dest_tc": "灣仔海濱",
-        "orig_en": "MTR TSUEN WAN WEST STATION",
-        "orig_tc": "港鐵荃灣西站",
-        "route": "PN1",
-        "service_type": "1",
-        "special_remark_en": "Normal",
-        "special_remark_tc": "",
-        "stops": [
-          "SB14N10500",
-          "SB15N01040",
-          "SB15N11810",
-          "SB13N10300",
-          "SB15N01200",
-          "SB15N04250"
-        ]
-      },
-      {
-        "bound": "I",
-        "dest_en": "MOKO",
-        "dest_tc": "旺角MOKO",
-        "orig_en": "Hong Kong Palace Museum",
-        "orig_tc": "香港故宮文化博物館",
-        "route": "PN2",
-        "service_type": "1",
-        "special_remark_en": "Normal",
-        "special_remark_tc": "",
-        "stops": [
-          "SB15N20100",
-          "SB15N01140",
-          "SB15N01070",
-          "SB15N01220",
-          "SB15N01210"
-        ]
-      },
-      {
-        "bound": "O",
-        "dest_en": "Hong Kong Palace Museum",
-        "dest_tc": "香港故宮文化博物館",
-        "orig_en": "MOKO",
-        "orig_tc": "旺角MOKO",
-        "route": "PN2",
-        "service_type": "1",
-        "special_remark_en": "Normal",
-        "special_remark_tc": "",
-        "stops": [
-          "SB15N01210",
-          "SB15N01220",
-          "SB15N01070",
-          "SB15N01140",
-          "SB15N20100"
-        ]
-      },
-      {
-        "bound": "I",
-        "dest_en": "PopWalk",
-        "dest_tc": "PopWalk 天晉滙",
-        "orig_en": "WAN CHAI HARBOUR PROMENADE",
-        "orig_tc": "灣仔海濱",
-        "route": "PN3",
-        "service_type": "1",
-        "special_remark_en": "Normal",
-        "special_remark_tc": "",
-        "stops": [
-          "SB15N04250",
-          "SB15N01200",
-          "SB13N10300",
-          "SB15N11810",
-          "SB15N03200",
-          "SB15N03100"
-        ]
-      },
-      {
-        "bound": "O",
-        "dest_en": "WAN CHAI HARBOUR PROMENADE",
-        "dest_tc": "灣仔海濱",
-        "orig_en": "PopWalk",
-        "orig_tc": "PopWalk 天晉滙",
-        "route": "PN3",
-        "service_type": "1",
-        "special_remark_en": "Normal",
-        "special_remark_tc": "",
-        "stops": [
-          "SB15N03100",
-          "SB15N03200",
-          "SB15N10700",
-          "SB15N11810",
-          "SB13N10300",
-          "SB15N01200",
-          "SB15N04250"
-        ]
-      },
-      {
-        "bound": "I",
-        "dest_en": "Ma On Shan Plaza ( On Chun Street)",
-        "dest_tc": "馬鞍山廣埸(鞍駿街)",
-        "orig_en": "HONG KONG PALACE MUSEUM",
-        "orig_tc": "香港故宮文化博物館",
-        "route": "PN4",
-        "service_type": "1",
-        "special_remark_en": "Normal",
-        "special_remark_tc": "",
-        "stops": [
-          "SB15N20100",
-          "SB15N01140",
-          "SB15N01070",
-          "SB15N09100",
-          "SB15N08900"
-        ]
-      },
-      {
-        "bound": "O",
-        "dest_en": "HONG KONG PALACE MUSEUM",
-        "dest_tc": "香港故宮文化博物館",
-        "orig_en": "Ma On Shan Plaza ( On Chun Street)",
-        "orig_tc": "馬鞍山廣埸(鞍駿街)",
-        "route": "PN4",
-        "service_type": "1",
-        "special_remark_en": "Normal",
-        "special_remark_tc": "",
-        "stops": [
-          "SB15N08900",
-          "SB15N09100",
-          "SB15N01070",
-          "SB15N01140",
-          "SB15N20100"
-        ]
-      },
-      {
-        "bound": "I",
-        "dest_en": "MA WAN(PAK YAN ROAD)",
-        "dest_tc": "馬灣(珀欣路)",
-        "orig_en": "Hyatt Centric Victoria Harbour Hong Kong",
-        "orig_tc": "北角香港維港凱悅尚萃酒店",
-        "route": "PN5",
-        "service_type": "1",
-        "special_remark_en": "Normal",
-        "special_remark_tc": "",
-        "stops": [
-          "SB15N10700",
-          "SB13N10300",
-          "SB15N11810",
-          "SB15N04250",
-          "SB15N01200",
-          "SB15N02900",
-          "SB14N10000"
-        ]
-      },
-      {
-        "bound": "O",
-        "dest_en": "Hyatt Centric Victoria Harbour Hong Kong",
-        "dest_tc": "北角香港維港凱悅尚萃酒店",
-        "orig_en": "MA WAN(PAK YAN ROAD)",
-        "orig_tc": "馬灣(珀欣路)",
-        "route": "PN5",
-        "service_type": "1",
-        "special_remark_en": "Normal",
-        "special_remark_tc": "",
-        "stops": [
-          "SB14N10000",
-          "SB15N02900",
-          "SB15N01200",
-          "SB15N04250",
-          "SB15N11810",
-          "SB13N10300",
-          "SB15N10700"
-        ]
-      },
-      {
-        "bound": "I",
-        "dest_en": "MTR TSUEN WAN WEST STATION",
-        "dest_tc": "荃灣西站",
-        "orig_en": "Avenue of Stars",
-        "orig_tc": "星光大道",
-        "route": "PN6",
-        "service_type": "1",
-        "special_remark_en": "Normal",
-        "special_remark_tc": "",
-        "stops": [
-          "SB15N01070",
-          "SB15N01140",
-          "SB15N20100",
-          "SB15N01020",
-          "SB14N10500"
-        ]
-      },
-      {
-        "bound": "O",
-        "dest_en": "Avenue of Stars",
-        "dest_tc": "星光大道",
-        "orig_en": "MTR TSUEN WAN WEST STATION",
-        "orig_tc": "荃灣西站",
-        "route": "PN6",
-        "service_type": "1",
-        "special_remark_en": "Normal",
-        "special_remark_tc": "",
-        "stops": [
-          "SB14N10500",
-          "SB15N01020",
-          "SB15N20100",
-          "SB15N01140",
-          "SB15N01070"
-        ]
-      },
-      {
         "bound": "O",
         "dest_en": "Lantau Link BBI (Circular)",
         "dest_tc": "青嶼幹線轉車站(循環線)",
@@ -90267,7 +89974,7 @@
         "stop_name_zh": "曲街"
       },
       "003148": {
-        "stop_name_en": "Peninsula Hotel",
+        "stop_name_en": "The Peninsula",
         "stop_name_zh": "半島酒店"
       },
       "003149": {
@@ -92825,10 +92532,6 @@
       "004004": {
         "stop_name_en": "Ching Tin Estate",
         "stop_name_zh": "菁田邨"
-      },
-      "004020": {
-        "stop_name_en": "Castle Peak Hospital",
-        "stop_name_zh": "青山醫院"
       }
     },
     "kmb": {
@@ -127008,50 +126711,36 @@
         "stop_name_zh": "荃灣站"
       },
       "SB15N01020": {
-        "lat": 22.334115,
-        "long": 114.142578,
         "stop_name_en": "MANHATTAN HILL",
         "stop_name_wrap_en": "MANHATTAN HILL",
         "stop_name_zh": "曼克頓山"
       },
       "SB15N01040": {
-        "lat": 22.314364,
-        "long": 114.164318,
         "stop_name_en": "OLYMPIC (HOI WANG ROAD)",
         "stop_name_wrap_en": "OLYMPIC (HOI WANG ROAD)",
         "stop_name_zh": "奧運(海泓道)"
       },
       "SB15N01070": {
-        "lat": 22.296511,
-        "long": 114.177189,
         "stop_name_en": "AVENUE OF STARS",
         "stop_name_wrap_en": "AVENUE OF STARS",
         "stop_name_zh": "星光大道"
       },
       "SB15N01140": {
-        "lat": 22.294988,
-        "long": 114.171243,
         "stop_name_en": "THE PENINSULA",
         "stop_name_wrap_en": "THE PENINSULA",
         "stop_name_zh": "半島酒店"
       },
       "SB15N01200": {
-        "lat": 22.286032,
-        "long": 114.161171,
         "stop_name_en": "CENTRAL HARBOURFRONT",
         "stop_name_wrap_en": "CENTRAL HARBOURFRONT",
         "stop_name_zh": "中環海濱"
       },
       "SB15N01210": {
-        "lat": 22.324613,
-        "long": 114.17257,
         "stop_name_en": "MOKO",
         "stop_name_wrap_en": "MOKO",
         "stop_name_zh": "旺角MOKO"
       },
       "SB15N01220": {
-        "lat": 22.302083,
-        "long": 114.182547,
         "stop_name_en": "HUNG HOM STATION",
         "stop_name_wrap_en": "HUNG HOM STATION",
         "stop_name_zh": "紅磡站"
@@ -127064,8 +126753,6 @@
         "stop_name_zh": "南昌站 (V WALK)"
       },
       "SB15N02900": {
-        "lat": 22.359745,
-        "long": 114.107757,
         "stop_name_en": "TSING YI STATION",
         "stop_name_wrap_en": "TSING YI STATION",
         "stop_name_zh": "青衣站"
@@ -127099,8 +126786,6 @@
         "stop_name_zh": "觀塘The ANGLE"
       },
       "SB15N03200": {
-        "lat": 22.296803,
-        "long": 114.269336,
         "stop_name_en": "LOHAS PARK STATION",
         "stop_name_wrap_en": "LOHAS PARK STATION",
         "stop_name_zh": "康城站"
@@ -127221,8 +126906,6 @@
         "stop_name_zh": "馬鞍山廣埸"
       },
       "SB15N09100": {
-        "lat": 22.374121,
-        "long": 114.179446,
         "stop_name_en": "TAI WAI STATION (TSUEN NAM ROAD)",
         "stop_name_wrap_en": "TAI WAI STATION (TSUEN NAM ROAD)",
         "stop_name_zh": "大圍站(村南道)"
@@ -127242,8 +126925,6 @@
         "stop_name_zh": "中環龍和道"
       },
       "SB15N11810": {
-        "lat": 22.280452,
-        "long": 114.186861,
         "stop_name_en": "VICTORIA PARK",
         "stop_name_wrap_en": "VICTORIA PARK",
         "stop_name_zh": "維多利亞公園"
