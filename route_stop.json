@@ -57557,7 +57557,7 @@
           "CA07N54250",
           "LO04E11000",
           "CA07N54650",
-          "TA44S12000",
+          "TA44S12500",
           "LA03S17500",
           "NA06S15500",
           "NA06S24250",
@@ -57585,7 +57585,7 @@
           "PO23S10000",
           "LO04E11000",
           "CA07N54650",
-          "TA44S12000",
+          "TA44S12500",
           "LA03S17500",
           "NA06S15500",
           "NA06S24250",
@@ -58317,7 +58317,7 @@
           "TI17W09500",
           "TI12S09000",
           "TI10S10000",
-          "TA44S12000",
+          "TA44S12500",
           "LA03S17500",
           "NA06S15500",
           "NA06S24250",
@@ -73522,6 +73522,30 @@
           "CA07N54300",
           "YU07T09500",
           "CA07N54730",
+          "LO04T09500",
+          "HU09T12500"
+        ]
+      },
+      {
+        "bound": "O",
+        "dest_en": "HUANGGANG PORT",
+        "dest_tc": "皇崗口岸",
+        "orig_en": "TIN FU",
+        "orig_tc": "天富",
+        "route": "B11",
+        "service_type": "6",
+        "special_remark_en": "Omit Yuen Long",
+        "special_remark_tc": "不經元朗",
+        "stops": [
+          "TI07T10050",
+          "TI05N15950",
+          "TI05N16350",
+          "WE02E10350",
+          "TI12S06850",
+          "TI12S08350",
+          "TI12S08950",
+          "TI10S10150",
+          "TI10S10650",
           "LO04T09500",
           "HU09T12500"
         ]
@@ -134444,6 +134468,13 @@
         "stop_name_wrap_en": "TIN YAN ESTATE",
         "stop_name_zh": "天恩邨"
       },
+      "TI05N15950": {
+        "lat": 22.464583,
+        "long": 113.997341,
+        "stop_name_en": "TIN YAN ESTATE",
+        "stop_name_wrap_en": "TIN YAN ESTATE",
+        "stop_name_zh": "天恩邨"
+      },
       "TI05N16000": {
         "lat": 22.464231,
         "long": 113.997238,
@@ -134461,6 +134492,13 @@
       "TI05N16300": {
         "lat": 22.468122,
         "long": 113.999172,
+        "stop_name_en": "TIN CHAK ESTATE",
+        "stop_name_wrap_en": "TIN CHAK ESTATE",
+        "stop_name_zh": "天澤邨"
+      },
+      "TI05N16350": {
+        "lat": 22.468013,
+        "long": 113.999082,
         "stop_name_en": "TIN CHAK ESTATE",
         "stop_name_wrap_en": "TIN CHAK ESTATE",
         "stop_name_zh": "天澤邨"
@@ -135266,6 +135304,13 @@
         "stop_name_wrap_en": "KENSWOOD COURT",
         "stop_name_zh": "景湖居"
       },
+      "TI10S10150": {
+        "lat": 22.457417,
+        "long": 114.005619,
+        "stop_name_en": "KENSWOOD COURT",
+        "stop_name_wrap_en": "KENSWOOD COURT",
+        "stop_name_zh": "景湖居"
+      },
       "TI10S10202": {
         "lat": 22.457563,
         "long": 114.005385,
@@ -135288,6 +135333,13 @@
       "TI10S10600": {
         "lat": 22.453091,
         "long": 114.006201,
+        "stop_name_en": "TIN TSZ ESTATE",
+        "stop_name_wrap_en": "TIN TSZ ESTATE",
+        "stop_name_zh": "天慈邨"
+      },
+      "TI10S10650": {
+        "lat": 22.45311,
+        "long": 114.006267,
         "stop_name_en": "TIN TSZ ESTATE",
         "stop_name_wrap_en": "TIN TSZ ESTATE",
         "stop_name_zh": "天慈邨"
@@ -135393,6 +135445,13 @@
         "stop_name_wrap_en": "VIANNI COVE",
         "stop_name_zh": "慧景軒"
       },
+      "TI12S06850": {
+        "lat": 22.465887,
+        "long": 114.005102,
+        "stop_name_en": "VIANNI COVE",
+        "stop_name_wrap_en": "VIANNI COVE",
+        "stop_name_zh": "慧景軒"
+      },
       "TI12S06900": {
         "lat": 22.465728,
         "long": 114.005017,
@@ -135433,6 +135492,13 @@
         "stop_name_wrap_en": "HKFYG LEE SHAU|KEE COLLEGE",
         "stop_name_zh": "李兆基書院"
       },
+      "TI12S08350": {
+        "lat": 22.463255,
+        "long": 114.004127,
+        "stop_name_en": "HKFYG LEE SHAU KEE COLLEGE",
+        "stop_name_wrap_en": "HKFYG LEE SHAU|KEE COLLEGE",
+        "stop_name_zh": "李兆基書院"
+      },
       "TI12S08752": {
         "lat": 22.461038,
         "long": 114.004351,
@@ -135443,6 +135509,13 @@
       "TI12S08900": {
         "lat": 22.461038,
         "long": 114.004351,
+        "stop_name_en": "MAYWOOD COURT",
+        "stop_name_wrap_en": "MAYWOOD COURT",
+        "stop_name_zh": "美湖居"
+      },
+      "TI12S08950": {
+        "lat": 22.46066,
+        "long": 114.004696,
         "stop_name_en": "MAYWOOD COURT",
         "stop_name_wrap_en": "MAYWOOD COURT",
         "stop_name_zh": "美湖居"
@@ -140417,6 +140490,13 @@
       "WE02E10250": {
         "lat": 22.469846,
         "long": 114.002807,
+        "stop_name_en": "HONG KONG WETLAND PARK",
+        "stop_name_wrap_en": "HONG KONG|WETLAND PARK",
+        "stop_name_zh": "香港濕地公園"
+      },
+      "WE02E10350": {
+        "lat": 22.469742,
+        "long": 114.002805,
         "stop_name_en": "HONG KONG WETLAND PARK",
         "stop_name_wrap_en": "HONG KONG|WETLAND PARK",
         "stop_name_zh": "香港濕地公園"
