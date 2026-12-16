@@ -24110,7 +24110,7 @@
         "dest_en": "Tung Chung Station",
         "dest_zh": "東涌站",
         "orig_en": "AsiaWorld-Expo",
-        "orig_zh": "機場博覽館",
+        "orig_zh": "亞洲國際博覽館",
         "route": "X1",
         "stops": [
           "002672",
@@ -24120,7 +24120,7 @@
       {
         "bound": "O",
         "dest_en": "AsiaWorld-Expo",
-        "dest_zh": "機場博覽館",
+        "dest_zh": "亞洲國際博覽館",
         "orig_en": "Tung Chung Station",
         "orig_zh": "東涌站",
         "route": "X1",
