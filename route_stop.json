@@ -18181,7 +18181,7 @@
         "stops": [
           "001837",
           "002672",
-          "003482",
+          "003304",
           "003540",
           "001854",
           "001766",
@@ -18251,7 +18251,7 @@
           "002714",
           "002715",
           "002672",
-          "003482",
+          "003304",
           "003550",
           "001837"
         ]
@@ -18266,7 +18266,7 @@
         "stops": [
           "001837",
           "002672",
-          "003482",
+          "003304",
           "003540",
           "001854",
           "001766",
@@ -18340,7 +18340,7 @@
           "002714",
           "002715",
           "002672",
-          "003482",
+          "003304",
           "003550",
           "001837"
         ]
@@ -18384,7 +18384,7 @@
         "stops": [
           "001837",
           "002672",
-          "003482",
+          "003304",
           "003540",
           "001854",
           "001766",
@@ -18436,7 +18436,7 @@
           "002714",
           "002715",
           "002672",
-          "003482",
+          "003304",
           "003550",
           "001837"
         ]
@@ -21230,6 +21230,47 @@
         ]
       },
       {
+        "bound": "I",
+        "dest_en": "Tai Kok Tsui (Island Harbourview)",
+        "dest_zh": "大角咀 (維港灣)",
+        "orig_en": "Kai Tak (Muk On Street)",
+        "orig_zh": "啟德 (沐安街)",
+        "route": "N20",
+        "stops": [
+          "001603",
+          "001777",
+          "001692",
+          "001595",
+          "001424",
+          "001585",
+          "001775",
+          "001559",
+          "001561",
+          "001565",
+          "001567",
+          "001568",
+          "001569",
+          "001570",
+          "001571",
+          "001587",
+          "003302",
+          "001807",
+          "001478",
+          "001397",
+          "002985",
+          "002986",
+          "003326",
+          "003580",
+          "003708",
+          "003612",
+          "003880",
+          "003884",
+          "003535",
+          "003907",
+          "003519"
+        ]
+      },
+      {
         "bound": "O",
         "dest_en": "Kai Tak (Muk On Street)",
         "dest_zh": "啟德 (沐安街)",
@@ -21237,6 +21278,38 @@
         "orig_zh": "大角咀 (維港灣)",
         "route": "N20",
         "stops": [
+          "003519",
+          "003790",
+          "003520",
+          "003890",
+          "003877",
+          "003885",
+          "003708",
+          "003612",
+          "003504",
+          "003911",
+          "001811",
+          "001812",
+          "001813",
+          "003330",
+          "001531",
+          "003331",
+          "001477",
+          "003301",
+          "001541",
+          "001542",
+          "001543",
+          "001544",
+          "003334",
+          "001817",
+          "003152",
+          "001551",
+          "001553",
+          "001396",
+          "001423",
+          "002878",
+          "003511",
+          "003512",
           "001603",
           "001777",
           "001692",
@@ -70898,7 +70971,7 @@
           "SH11N11500",
           "TA20N10002",
           "TA20N11000",
-          "WO04N12502",
+          "WO04N12500",
           "WO04N13000",
           "LE07T10252"
         ]
@@ -70935,7 +71008,7 @@
           "SH11N11500",
           "TA20N10002",
           "TA20N11000",
-          "WO04N12502",
+          "WO04N12500",
           "WO04N13000",
           "LE07T10252"
         ]
@@ -78616,7 +78689,7 @@
           "SH11N11500",
           "TA20N10002",
           "TA20N11000",
-          "WO04N12502",
+          "WO04N12500",
           "WO04N13000",
           "LE07T10252"
         ]
@@ -79877,6 +79950,150 @@
           "SB14N10250",
           "SB15N07300",
           "SB15N07000"
+        ]
+      },
+      {
+        "bound": "O",
+        "dest_en": "CENTRAL FERRY PIER",
+        "dest_tc": "中環碼頭",
+        "orig_en": "METRO CITY",
+        "orig_tc": "寶琳新都城",
+        "route": "PN7",
+        "service_type": "1",
+        "special_remark_en": "Normal",
+        "special_remark_tc": "",
+        "stops": [
+          "SB15N04110",
+          "SB15N04100",
+          "SB15N10700",
+          "SB15N11810",
+          "SB13S10400",
+          "SB15N04250",
+          "SB15N01200",
+          "SB15N04250",
+          "SB13S10400",
+          "SB15N11810",
+          "SB15N10700",
+          "SB15N04100",
+          "SB15N04110"
+        ]
+      },
+      {
+        "bound": "O",
+        "dest_en": "AVENUE OF STAR",
+        "dest_tc": "星光大道",
+        "orig_en": "Hong Kong Palace Museum",
+        "orig_tc": "東涌站",
+        "route": "PN8",
+        "service_type": "1",
+        "special_remark_en": "Normal",
+        "special_remark_tc": "",
+        "stops": [
+          "SB15N07500",
+          "SB15N01040",
+          "SB15N20100",
+          "SB15N01140",
+          "SB15N01070",
+          "SB15N01140",
+          "SB15N20100",
+          "SB15N01040",
+          "SB15N07500"
+        ]
+      },
+      {
+        "bound": "O",
+        "dest_en": "Hyatt Centric Victoria Harbour Hong Kong",
+        "dest_tc": "北角香港維港凱悅尚萃酒店",
+        "orig_en": "Manhattan Hill",
+        "orig_tc": "曼克頓山",
+        "route": "PN9",
+        "service_type": "1",
+        "special_remark_en": "Normal",
+        "special_remark_tc": "",
+        "stops": [
+          "SB15N01020",
+          "SB15N01170",
+          "SB15N01200",
+          "SB15N04250",
+          "SB13S10400",
+          "SB15N11810",
+          "SB15N10700",
+          "SB15N11810",
+          "SB13S10400",
+          "SB15N04250",
+          "SB15N01200",
+          "SB15N02500",
+          "SB15N01020"
+        ]
+      },
+      {
+        "bound": "O",
+        "dest_en": "Avenue of Stars",
+        "dest_tc": "星光大道",
+        "orig_en": "HANG HAU (MING SHING STREET)",
+        "orig_tc": "坑口 (名成街)",
+        "route": "PN10",
+        "service_type": "1",
+        "special_remark_en": "Normal",
+        "special_remark_tc": "",
+        "stops": [
+          "SB15N04100",
+          "SB15N20100",
+          "SB15N01140",
+          "SB15N01070",
+          "SB15N01140",
+          "SB15N20100",
+          "SB15N04100"
+        ]
+      },
+      {
+        "bound": "O",
+        "dest_en": "Hyatt Centric Victoria Harbour Hong Kong",
+        "dest_tc": "香港維港凱悅尚萃酒店",
+        "orig_en": "YOHO MALL (YUEN LONG)",
+        "orig_tc": "元朗 形點",
+        "route": "PN11",
+        "service_type": "1",
+        "special_remark_en": "Normal",
+        "special_remark_tc": "",
+        "stops": [
+          "SB15N06000",
+          "SB15N06300",
+          "SB15N01200",
+          "SB15N04250",
+          "SB13S10400",
+          "SB15N11810",
+          "SB15N10700",
+          "SB15N11810",
+          "SB13S10400",
+          "SB15N04250",
+          "SB15N01200",
+          "SB15N06300",
+          "SB15N06000"
+        ]
+      },
+      {
+        "bound": "O",
+        "dest_en": "Avenue of Stars",
+        "dest_tc": "星光大道",
+        "orig_en": "PAK SHEK KOK (FO YIN ROAD)",
+        "orig_tc": "白石角(科研路)",
+        "route": "PN12",
+        "service_type": "1",
+        "special_remark_en": "Normal",
+        "special_remark_tc": "",
+        "stops": [
+          "SB15N08100",
+          "SB15N08150",
+          "SB15N08200",
+          "SB15N20100",
+          "SB15N01140",
+          "SB15N01070",
+          "SB15N01140",
+          "SB15N20100",
+          "SB15N08200",
+          "SB15N08150",
+          "SB15N08100"
         ]
       },
       {
@@ -90481,6 +90698,14 @@
         "stop_name_en": "LOHAS Park",
         "stop_name_zh": "日出康城"
       },
+      "003330": {
+        "stop_name_en": "Hung Fook Street",
+        "stop_name_zh": "鴻福街"
+      },
+      "003331": {
+        "stop_name_en": "Man Yue Street",
+        "stop_name_zh": "民裕街"
+      },
       "003332": {
         "stop_name_en": "Wang Lung Street",
         "stop_name_zh": "橫龍街"
@@ -90984,10 +91209,6 @@
       "003481": {
         "stop_name_en": "Ching Pik House Tin Ching Estate",
         "stop_name_zh": "天晴邨晴碧樓"
-      },
-      "003482": {
-        "stop_name_en": "Sky City Interchange",
-        "stop_name_zh": "航天城交匯處"
       },
       "003484": {
         "stop_name_en": "So Kwun Wat",
@@ -126735,26 +126956,43 @@
         "stop_name_zh": "荃灣站"
       },
       "SB15N01020": {
+        "lat": 22.334115,
+        "long": 114.142578,
         "stop_name_en": "MANHATTAN HILL",
         "stop_name_wrap_en": "MANHATTAN HILL",
         "stop_name_zh": "曼克頓山"
       },
       "SB15N01040": {
+        "lat": 22.314364,
+        "long": 114.164318,
         "stop_name_en": "OLYMPIC (HOI WANG ROAD)",
         "stop_name_wrap_en": "OLYMPIC (HOI WANG ROAD)",
         "stop_name_zh": "奧運(海泓道)"
       },
       "SB15N01070": {
+        "lat": 22.296511,
+        "long": 114.177189,
         "stop_name_en": "AVENUE OF STARS",
         "stop_name_wrap_en": "AVENUE OF STARS",
         "stop_name_zh": "星光大道"
       },
       "SB15N01140": {
+        "lat": 22.294988,
+        "long": 114.171243,
         "stop_name_en": "THE PENINSULA",
         "stop_name_wrap_en": "THE PENINSULA",
         "stop_name_zh": "半島酒店"
       },
+      "SB15N01170": {
+        "lat": 22.336102,
+        "long": 114.149431,
+        "stop_name_en": "TAI NAN WEST STREET",
+        "stop_name_wrap_en": "TAI NAN WEST|STREET",
+        "stop_name_zh": "大南西街"
+      },
       "SB15N01200": {
+        "lat": 22.286032,
+        "long": 114.161171,
         "stop_name_en": "CENTRAL HARBOURFRONT",
         "stop_name_wrap_en": "CENTRAL HARBOURFRONT",
         "stop_name_zh": "中環海濱"
@@ -126768,6 +127006,13 @@
         "stop_name_en": "HUNG HOM STATION",
         "stop_name_wrap_en": "HUNG HOM STATION",
         "stop_name_zh": "紅磡站"
+      },
+      "SB15N02500": {
+        "lat": 22.335146,
+        "long": 114.147718,
+        "stop_name_en": "BANYAN GARDEN",
+        "stop_name_wrap_en": "BANYAN GARDEN",
+        "stop_name_zh": "泓景臺"
       },
       "SB15N02700": {
         "lat": 22.32731,
@@ -126821,6 +127066,20 @@
         "stop_name_wrap_en": "MEI YU STREET",
         "stop_name_zh": "美裕街"
       },
+      "SB15N04100": {
+        "lat": 22.315702,
+        "long": 114.265331,
+        "stop_name_en": "HANG HAU (MING SHING STREET)",
+        "stop_name_wrap_en": "HANG HAU|(MING SHING STREET)",
+        "stop_name_zh": "坑口(名成街)"
+      },
+      "SB15N04110": {
+        "lat": 22.322725,
+        "long": 114.257388,
+        "stop_name_en": "METRO CITY (PO LAM)",
+        "stop_name_wrap_en": "METRO CITY (PO LAM)",
+        "stop_name_zh": "寶林新都城"
+      },
       "SB15N04250": {
         "lat": 22.282871,
         "long": 114.1793,
@@ -126868,6 +127127,13 @@
         "stop_name_wrap_en": "DB NORTH PLAZA",
         "stop_name_zh": "愉景北商場"
       },
+      "SB15N07500": {
+        "lat": 22.290389,
+        "long": 113.939728,
+        "stop_name_en": "TUNG CHUNG STATION",
+        "stop_name_wrap_en": "TUNG CHUNG STATION",
+        "stop_name_zh": "東涌站"
+      },
       "SB15N07700": {
         "lat": 22.502837,
         "long": 114.124774,
@@ -126895,6 +127161,13 @@
         "stop_name_en": "PAK SHEK KOK (FO YIN ROAD)",
         "stop_name_wrap_en": "PAK SHEK KOK|(FO YIN ROAD)",
         "stop_name_zh": "白石角(科研路)"
+      },
+      "SB15N08150": {
+        "lat": 22.395053,
+        "long": 114.198254,
+        "stop_name_en": "FO TAN STATION",
+        "stop_name_wrap_en": "FO TAN STATION",
+        "stop_name_zh": "火炭站"
       },
       "SB15N08200": {
         "lat": 22.382023,
@@ -126949,6 +127222,8 @@
         "stop_name_zh": "中環龍和道"
       },
       "SB15N11810": {
+        "lat": 22.280452,
+        "long": 114.186861,
         "stop_name_en": "VICTORIA PARK",
         "stop_name_wrap_en": "VICTORIA PARK",
         "stop_name_zh": "維多利亞公園"
@@ -140932,8 +141207,6 @@
         "stop_name_zh": "和宜合道運動場"
       },
       "WO04N12502": {
-        "lat": 22.373954,
-        "long": 114.136349,
         "stop_name_en": "WO YI HOP ROAD SPORTSGROUND",
         "stop_name_wrap_en": "WO YI HOP ROAD|SPORTSGROUND",
         "stop_name_zh": "和宜合道運動場"
