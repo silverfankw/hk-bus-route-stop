@@ -23144,10 +23144,10 @@
       },
       {
         "bound": "I",
-        "dest_en": "Tai Kok Tsui (Island Harbourview)",
-        "dest_zh": "大角咀 (維港灣)",
-        "orig_en": "Kai Tak (Muk On Street)",
-        "orig_zh": "啟德 (沐安街)",
+        "dest_en": "Kai Tak Cruise Terminal",
+        "dest_zh": "啟德郵輪碼頭",
+        "orig_en": "Tai Kok Tsui (Island Harbourview)",
+        "orig_zh": "大角咀 (維港灣)",
         "route": "N20",
         "stops": [
           "001603",
@@ -23188,10 +23188,10 @@
       },
       {
         "bound": "O",
-        "dest_en": "Kai Tak (Muk On Street)",
-        "dest_zh": "啟德 (沐安街)",
-        "orig_en": "Tai Kok Tsui (Island Harbourview)",
-        "orig_zh": "大角咀 (維港灣)",
+        "dest_en": "Tai Kok Tsui (Island Harbourview)",
+        "dest_zh": "大角咀 (維港灣)",
+        "orig_en": "Kai Tak Cruise Terminal",
+        "orig_zh": "啟德郵輪碼頭",
         "route": "N20",
         "stops": [
           "003519",
@@ -84386,26 +84386,27 @@
         "orig_tc": "大學站",
         "route": "N272",
         "service_type": "1",
-        "special_remark_en": "",
-        "special_remark_tc": "",
+        "special_remark_en": "On 1/1/2027 late night only",
+        "special_remark_tc": "只於 1/1/2027 深夜 提供服務",
         "stops": [
           "UN01T11500",
           "SC02N09500",
           "SC02N10000",
-          "SC02N10500",
-          "CH41N09500",
+          "SC02N11000",
+          "CH41N10000",
+          "CH41N10500",
           "CH41N10750",
           "PA04T10000",
           "FO04S10000",
           "PO24S10000",
           "CH41S09750",
-          "CH41S10250",
+          "CH41S10150",
           "CH41S10400",
           "CH41S10900",
-          "SC02S08000",
+          "SC02S08500",
           "SC02S09750",
           "SC02S10750",
-          "UN01T10000"
+          "UN01T11500"
         ],
         "type": [
           "OVN"
@@ -140591,19 +140592,19 @@
         "lat": 22.329538,
         "long": 114.208095,
         "stop_name_en": "BLOCK 18|RICHLAND GARDENS",
-        "stop_name_zh": "麗晶花園18座"
+        "stop_name_zh": "麗晶18座"
       },
       "WA12N11000": {
         "lat": 22.330648,
         "long": 114.206988,
-        "stop_name_en": "BLOCK 13|RICHLAND GARDENS WANG CHI COURT",
-        "stop_name_zh": "麗晶花園13座宏緻苑"
+        "stop_name_en": "BLOCK 13|RICHLAND GARDENS",
+        "stop_name_zh": "麗晶13座"
       },
       "WA12N11500": {
         "lat": 22.330688,
         "long": 114.206918,
-        "stop_name_en": "BLOCK 13|RICHLAND GARDENS WANG CHI COURT",
-        "stop_name_zh": "麗晶花園13座宏緻苑"
+        "stop_name_en": "BLOCK 13|RICHLAND GARDENS",
+        "stop_name_zh": "麗晶13座"
       },
       "WA12S07000": {
         "lat": 22.331389,
@@ -142476,7 +142477,7 @@
       "YE01S10000": {
         "lat": 22.283215,
         "long": 114.194977,
-        "stop_name_en": "NORTH POINT GOVT|PRIMARY SCHOOL >CLOUD VIEW ROAD",
+        "stop_name_en": "NORTH POINT GOVT|PRIMARY SCHOOL>CLOUD VIEW ROAD",
         "stop_name_zh": "北角官立小學>雲景道"
       },
       "YE01S10500": {
