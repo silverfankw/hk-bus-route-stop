@@ -23226,30 +23226,7 @@
           "002878",
           "003511",
           "003512",
-          "001603",
-          "001777",
-          "001692",
-          "001595",
-          "001424",
-          "001585",
-          "003596",
-          "003597",
-          "002717",
-          "002718",
-          "002875",
-          "003061",
-          "003062",
-          "003406",
-          "003063",
-          "001572",
-          "001573",
-          "002976",
-          "003709",
-          "003795",
-          "003370",
-          "003537",
-          "003705",
-          "003507"
+          "001603"
         ],
         "type": [
           "OVN"
@@ -59666,7 +59643,7 @@
         "dest_en": "SO KWUN WAT (CIRCULAR)",
         "dest_tc": "掃管笏(循環線)",
         "orig_en": "TUEN MUN ROAD BBI",
-        "orig_tc": "屯門公路轉車站(屯門方向)",
+        "orig_tc": "屯門公路轉車站",
         "route": "252",
         "service_type": "1",
         "special_remark_en": "Normal",
@@ -82666,6 +82643,43 @@
       },
       {
         "bound": "O",
+        "dest_en": "TSING YI (CHEUNG WANG ESTATE)",
+        "dest_tc": "青衣(長宏邨)",
+        "orig_en": "TSUEN WAN STATION",
+        "orig_tc": "荃灣站",
+        "route": "N43",
+        "service_type": "1",
+        "special_remark_en": "Service on LNY EVE",
+        "special_remark_tc": "",
+        "stops": [
+          "TS10T10500",
+          "TA10S10000",
+          "SH03E10500",
+          "SH03E12200",
+          "SH03E14000",
+          "CH05T08000",
+          "FU05S10000",
+          "FU05S10500",
+          "FU05S11000",
+          "TS07S10000",
+          "TS07S10500",
+          "TS08S10000",
+          "TS08S10500",
+          "TS08S13000",
+          "CH14W10000",
+          "CH14W10500",
+          "CH14W11000",
+          "CH14W11500",
+          "LI03N10000",
+          "LI03N10500",
+          "CH21T10500"
+        ],
+        "type": [
+          "OVN"
+        ]
+      },
+      {
+        "bound": "O",
         "dest_en": "TUNG CHUNG (YAT TUNG)",
         "dest_tc": "東涌(逸東)",
         "orig_en": "AIRPORT (GROUND TRANSPORTATION CENTRE)",
@@ -83982,6 +83996,47 @@
           "LI03N10000",
           "LI03N10500",
           "CH21T10000"
+        ],
+        "type": [
+          "OVN"
+        ]
+      },
+      {
+        "bound": "O",
+        "dest_en": "CHEUNG CHING (CIRCULAR)",
+        "dest_tc": "長青(循環線)",
+        "orig_en": "TSING YI STATION",
+        "orig_tc": "青衣站",
+        "route": "N243",
+        "service_type": "1",
+        "special_remark_en": "Specific Day Only",
+        "special_remark_tc": "",
+        "stops": [
+          "TS21T11500",
+          "TS16N11500",
+          "LI03N10000",
+          "LI03N10500",
+          "CH21T10500",
+          "FU05S10000",
+          "FU05S10500",
+          "FU05S11000",
+          "TS07S10000",
+          "CH22W10000",
+          "CH22W10500",
+          "CH22W10600",
+          "CH22W11000",
+          "CH14E10750",
+          "CH14E11000",
+          "CH14E12500",
+          "CH14E14000",
+          "TS08S10500",
+          "TS08S13000",
+          "TS08N10000",
+          "TS07N10500",
+          "TS16N10000",
+          "TS16N10500",
+          "TS16N11000",
+          "TS21T11500"
         ],
         "type": [
           "OVN"
@@ -96865,8 +96920,8 @@
         "stop_name_zh": "漁暉苑景暉閣"
       },
       "002939": {
-        "stop_name_en": "Shek O",
-        "stop_name_zh": "石澳"
+        "stop_name_en": "Shek O (Christmas Cabin)",
+        "stop_name_zh": "石澳(聖誕小屋)"
       },
       "002940": {
         "stop_name_en": "Lan Nai Wan",
@@ -99027,10 +99082,6 @@
       "003596": {
         "stop_name_en": "Argyle Centre",
         "stop_name_zh": "旺角中心"
-      },
-      "003597": {
-        "stop_name_en": "Sincere Podium",
-        "stop_name_zh": "先達廣場"
       },
       "003598": {
         "stop_name_en": "Nina Tower",
@@ -120489,8 +120540,8 @@
         "stop_name_zh": "天平邨天怡樓"
       },
       "LU08S10250": {
-        "lat": 22.054778,
-        "long": 114.131439,
+        "lat": 22.505236,
+        "long": 114.131505,
         "stop_name_en": "TIN YEE HOUSE|TIN PING ESTATE",
         "stop_name_zh": "天平邨天怡樓"
       },
@@ -124891,8 +124942,8 @@
       "PA10N10000": {
         "lat": 22.504379,
         "long": 114.096273,
-        "stop_name_en": "PAK SAU ROAD|KWU TUNG NORTH COMPLEX",
-        "stop_name_zh": "柏壽路古洞北綜合大樓"
+        "stop_name_en": "PAK SAU ROAD|KWU TUNG NORTH>COMPLEX",
+        "stop_name_zh": "柏壽路>古洞北>綜合大樓"
       },
       "PE01W10400": {
         "stop_name_en": "PENNINGTON|STREET",
