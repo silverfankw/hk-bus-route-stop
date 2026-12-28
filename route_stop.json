@@ -63759,30 +63759,26 @@
       },
       {
         "bound": "O",
-        "dest_en": "TIN PING ESTATE (CIRCULAR)",
-        "dest_tc": "天平邨(循環線)",
+        "dest_en": "SHEUNG SHUI (TAI PING)",
+        "dest_tc": "上水(太平)",
         "orig_en": "TSUI LAI GARDEN",
         "orig_tc": "翠麗花園",
         "route": "270",
         "service_type": "1",
-        "special_remark_en": "",
+        "special_remark_en": "Normal",
         "special_remark_tc": "",
         "stops": [
           "TS12T10000",
           "TI20E10000",
+          "TI01T10000",
           "LU08S10000",
           "LU08S10500",
-          "SA12W12000",
-          "LU08N10000",
-          "LU08N10500",
-          "TI01T10000",
-          "LU08S10250",
-          "LU08S10750",
-          "SA12W11500",
-          "LU08N10250",
-          "LU08N10750",
-          "TI20W10000",
-          "TS12T10000"
+          "SA12W13000",
+          "SA12E09000",
+          "CH23T11500",
+          "CH39W10500",
+          "PO22E10000",
+          "TA15T10500"
         ],
         "type": [
           "REG"
@@ -65630,8 +65626,8 @@
       },
       {
         "bound": "O",
-        "dest_en": "SHEUNG SHUI STATION (CIRCULAR)",
-        "dest_tc": "上水站(循環線)",
+        "dest_en": "SHEUNG SHUI STATION",
+        "dest_tc": "上水站",
         "orig_en": "SHEUNG SHUI (CHING HO)",
         "orig_tc": "上水(清河)",
         "route": "273B",
@@ -65641,9 +65637,7 @@
         "stops": [
           "CH23T10000",
           "CH39E10500",
-          "SA12W13000",
-          "SA12E09000",
-          "CH23T10000"
+          "SA12W13000"
         ],
         "type": [
           "REG"
@@ -90045,7 +90039,6 @@
           "CH14E11200",
           "CH14E12600",
           "CH14E13000",
-          "TS08S12000",
           "TS08N10000",
           "KA01E09500",
           "KA01E10000",
@@ -120973,8 +120966,6 @@
         "stop_name_zh": "天平邨天怡樓"
       },
       "LU08S10250": {
-        "lat": 22.505236,
-        "long": 114.131505,
         "stop_name_en": "TIN YEE HOUSE|TIN PING ESTATE",
         "stop_name_zh": "天平邨天怡樓"
       },
@@ -120985,8 +120976,6 @@
         "stop_name_zh": "龍豐花園"
       },
       "LU08S10750": {
-        "lat": 22.503073,
-        "long": 114.129594,
         "stop_name_en": "LUNG FUNG GARDEN",
         "stop_name_zh": "龍豐花園"
       },
