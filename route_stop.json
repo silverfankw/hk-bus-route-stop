@@ -3182,6 +3182,58 @@
         ]
       },
       {
+        "bound": "O",
+        "dest_en": "Heng Fa Chuen",
+        "dest_zh": "杏花邨",
+        "orig_en": "Central (Hong Kong Observation Wheel)",
+        "orig_zh": "中環 (香港摩天輪)",
+        "route": "18R",
+        "stops": [
+          "001032",
+          "001030",
+          "001031",
+          "003337",
+          "002422",
+          "002423",
+          "001256",
+          "001257",
+          "001265",
+          "002677",
+          "001267",
+          "001268",
+          "001269",
+          "001270",
+          "001296",
+          "001297",
+          "001298",
+          "001299",
+          "001216",
+          "001217",
+          "001218",
+          "001219",
+          "001220",
+          "001221",
+          "001336",
+          "001337",
+          "001338",
+          "001223",
+          "001224",
+          "001225",
+          "001362",
+          "001369",
+          "001370",
+          "001382",
+          "002790",
+          "002591",
+          "001344",
+          "001309",
+          "001306"
+        ],
+        "type": [
+          "REG"
+        ]
+      },
+      {
         "bound": "I",
         "dest_en": "Shau Kei Wan",
         "dest_zh": "筲箕灣",
@@ -4584,58 +4636,6 @@
           "002305",
           "002302",
           "002277"
-        ],
-        "type": [
-          "REG"
-        ]
-      },
-      {
-        "bound": "I",
-        "dest_en": "Central (Exchange Square)",
-        "dest_zh": "中環 (交易廣場)",
-        "orig_en": "Stanley Plaza",
-        "orig_zh": "赤柱廣場",
-        "route": "260X",
-        "stops": [
-          "002378",
-          "002387",
-          "002175",
-          "002180",
-          "002241",
-          "002197",
-          "002353",
-          "003969",
-          "002417",
-          "002421",
-          "001074",
-          "001033",
-          "001032"
-        ],
-        "type": [
-          "REG"
-        ]
-      },
-      {
-        "bound": "O",
-        "dest_en": "Stanley Plaza",
-        "dest_zh": "赤柱廣場",
-        "orig_en": "Central (Exchange Square)",
-        "orig_zh": "中環 (交易廣場)",
-        "route": "260X",
-        "stops": [
-          "001032",
-          "001031",
-          "001136",
-          "002423",
-          "003968",
-          "002350",
-          "002201",
-          "002252",
-          "002374",
-          "002179",
-          "002181",
-          "002386",
-          "002378"
         ],
         "type": [
           "REG"
@@ -6591,6 +6591,43 @@
         ],
         "type": [
           "REG"
+        ]
+      },
+      {
+        "bound": "O",
+        "dest_en": "Wong Chuk Hang",
+        "dest_zh": "黃竹坑",
+        "orig_en": "Central (Exchange Square)",
+        "orig_zh": "中環 (交易廣場)",
+        "route": "4S",
+        "stops": [
+          "001032",
+          "001034",
+          "001191",
+          "001119",
+          "001116",
+          "001120",
+          "002236",
+          "002237",
+          "002239",
+          "002240",
+          "002188",
+          "002189",
+          "002190",
+          "002333",
+          "002334",
+          "002341",
+          "002342",
+          "003287",
+          "002157",
+          "002158",
+          "002159",
+          "002344",
+          "002224",
+          "002223"
+        ],
+        "type": [
+          "EXPR"
         ]
       },
       {
@@ -17305,6 +17342,42 @@
         ]
       },
       {
+        "bound": "O",
+        "dest_en": "Tin Shui Wai (Tin Yan Estate)",
+        "dest_zh": "天水圍 (天恩邨)",
+        "orig_en": "Causeway Bay (Moreton Terrace)",
+        "orig_zh": "銅鑼灣 (摩頓台)",
+        "route": "967N",
+        "stops": [
+          "002536",
+          "002554",
+          "002440",
+          "002441",
+          "002443",
+          "002445",
+          "002447",
+          "001140",
+          "001053",
+          "001057",
+          "001193",
+          "001628",
+          "001972",
+          "002620",
+          "001988",
+          "002076",
+          "002650",
+          "002623",
+          "002077",
+          "002669",
+          "003481",
+          "002062",
+          "002666"
+        ],
+        "type": [
+          "WHC"
+        ]
+      },
+      {
         "bound": "I",
         "dest_en": "Tin Shui Wai (Tin Yan Estate)",
         "dest_zh": "天水圍 (天恩邨)",
@@ -20226,6 +20299,46 @@
           "001369",
           "001370",
           "001382"
+        ],
+        "type": [
+          "WHC",
+          "BDR"
+        ]
+      },
+      {
+        "bound": "I",
+        "dest_en": "Central",
+        "dest_zh": "中環",
+        "orig_en": "Huanggang Port",
+        "orig_zh": "皇崗口岸",
+        "route": "B13S",
+        "stops": [
+          "003939",
+          "001973",
+          "001629",
+          "001027",
+          "001029",
+          "001176"
+        ],
+        "type": [
+          "WHC",
+          "BDR"
+        ]
+      },
+      {
+        "bound": "O",
+        "dest_en": "Huanggang Port",
+        "dest_zh": "皇崗口岸",
+        "orig_en": "Central",
+        "orig_zh": "中環",
+        "route": "B13S",
+        "stops": [
+          "001033",
+          "001034",
+          "001036",
+          "001038",
+          "001628",
+          "003939"
         ],
         "type": [
           "WHC",
@@ -24276,6 +24389,53 @@
           "001823",
           "001763",
           "001764"
+        ],
+        "type": [
+          "OVN"
+        ]
+      },
+      {
+        "bound": "O",
+        "dest_en": "Stanley Market",
+        "dest_zh": "赤柱市場",
+        "orig_en": "Central (Exchange Square)",
+        "orig_zh": "中環 (交易廣場)",
+        "route": "N6X",
+        "stops": [
+          "001032",
+          "001031",
+          "001136",
+          "002479",
+          "002480",
+          "002481",
+          "002482",
+          "002484",
+          "002350",
+          "002351",
+          "002201",
+          "002199",
+          "002200",
+          "002247",
+          "002252",
+          "002248",
+          "002256",
+          "002267",
+          "002191",
+          "002193",
+          "002195",
+          "002376",
+          "002374",
+          "002176",
+          "002179",
+          "002181",
+          "002386",
+          "002378",
+          "002281",
+          "002303",
+          "002304",
+          "002305",
+          "002302",
+          "002277"
         ],
         "type": [
           "OVN"
@@ -41732,42 +41892,6 @@
         ],
         "type": [
           "EXPR"
-        ]
-      },
-      {
-        "bound": "I",
-        "dest_en": "YOHO MALL (YUEN LONG)",
-        "dest_tc": "元朗 形點",
-        "orig_en": "TAI TONG",
-        "orig_tc": "大棠",
-        "route": "68R",
-        "service_type": "1",
-        "special_remark_en": "25, 26/12",
-        "special_remark_tc": "25, 26/12",
-        "stops": [
-          "TA45N10000",
-          "CA07N54750"
-        ],
-        "type": [
-          "REG"
-        ]
-      },
-      {
-        "bound": "O",
-        "dest_en": "TAI TONG",
-        "dest_tc": "大棠",
-        "orig_en": "YOHO MALL (YUEN LONG)",
-        "orig_tc": "元朗 形點",
-        "route": "68R",
-        "service_type": "1",
-        "special_remark_en": "25, 26/12",
-        "special_remark_tc": "25, 26/12",
-        "stops": [
-          "CA07N54750",
-          "TA45N10000"
-        ],
-        "type": [
-          "REG"
         ]
       },
       {
@@ -87310,6 +87434,27 @@
         ]
       },
       {
+        "bound": "I",
+        "dest_en": "GO PARK",
+        "dest_tc": "西沙 GO PARK",
+        "orig_en": "Sheung Shui",
+        "orig_tc": "上水",
+        "route": "PB1",
+        "service_type": "2",
+        "special_remark_en": "Normal",
+        "special_remark_tc": "星期一至五",
+        "stops": [
+          "SB15N07700",
+          "SB15N08050",
+          "SB15N08100",
+          "SB15N08200",
+          "SB15N08400"
+        ],
+        "type": [
+          "PET"
+        ]
+      },
+      {
         "bound": "O",
         "dest_en": "Sheung Shui",
         "dest_tc": "上水",
@@ -87333,6 +87478,27 @@
         ]
       },
       {
+        "bound": "O",
+        "dest_en": "Sheung Shui",
+        "dest_tc": "上水",
+        "orig_en": "GO PARK",
+        "orig_tc": "西沙 GO PARK",
+        "route": "PB1",
+        "service_type": "2",
+        "special_remark_en": "Normal",
+        "special_remark_tc": "星期一至五",
+        "stops": [
+          "SB15N08400",
+          "SB15N08200",
+          "SB15N08100",
+          "SB15N08050",
+          "SB15N07700"
+        ],
+        "type": [
+          "PET"
+        ]
+      },
+      {
         "bound": "I",
         "dest_en": "GO PARK",
         "dest_tc": "西沙 GO PARK",
@@ -87344,6 +87510,28 @@
         "special_remark_tc": "星期六及日",
         "stops": [
           "SB15N20100",
+          "SB15N08750",
+          "SB15N03120",
+          "SB15N03110",
+          "SB15N03100",
+          "SB15N03800",
+          "SB15N08400"
+        ],
+        "type": [
+          "PET"
+        ]
+      },
+      {
+        "bound": "I",
+        "dest_en": "GO PARK",
+        "dest_tc": "西沙 GO PARK",
+        "orig_en": "KAI TAK (MUK YUEN STREET)",
+        "orig_tc": "啟德(沐元街)",
+        "route": "PB2",
+        "service_type": "2",
+        "special_remark_en": "Normal",
+        "special_remark_tc": "",
+        "stops": [
           "SB15N08750",
           "SB15N03120",
           "SB15N03110",
@@ -87379,6 +87567,28 @@
         ]
       },
       {
+        "bound": "O",
+        "dest_en": "KAI TAK (MUK YUEN STREET)",
+        "dest_tc": "啟德(沐元街)",
+        "orig_en": "GO PARK",
+        "orig_tc": "西沙 GO PARK",
+        "route": "PB2",
+        "service_type": "2",
+        "special_remark_en": "Normal",
+        "special_remark_tc": "",
+        "stops": [
+          "SB15N08400",
+          "SB15N03800",
+          "SB15N03100",
+          "SB15N03110",
+          "SB15N03120",
+          "SB15N08750"
+        ],
+        "type": [
+          "PET"
+        ]
+      },
+      {
         "bound": "I",
         "dest_en": "Hong Kong Palace Museum",
         "dest_tc": "香港故宮文化博物館",
@@ -87388,6 +87598,29 @@
         "service_type": "1",
         "special_remark_en": "Normal",
         "special_remark_tc": "星期六及日",
+        "stops": [
+          "SB15N11820",
+          "SB15N20400",
+          "SB15N10700",
+          "SB15N11800",
+          "SB15N04250",
+          "SB15N20500",
+          "SB15N20100"
+        ],
+        "type": [
+          "PET"
+        ]
+      },
+      {
+        "bound": "I",
+        "dest_en": "Hong Kong Palace Museum",
+        "dest_tc": "香港故宮文化博物館",
+        "orig_en": "Kornhill Plaza",
+        "orig_tc": "康怡廣場",
+        "route": "PB3",
+        "service_type": "2",
+        "special_remark_en": "Normal",
+        "special_remark_tc": "星期一至五",
         "stops": [
           "SB15N11820",
           "SB15N20400",
@@ -87425,6 +87658,29 @@
         ]
       },
       {
+        "bound": "O",
+        "dest_en": "Kornhill Plaza",
+        "dest_tc": "康怡廣場",
+        "orig_en": "Hong Kong Palace Museum",
+        "orig_tc": "香港故宮文化博物館",
+        "route": "PB3",
+        "service_type": "2",
+        "special_remark_en": "Normal",
+        "special_remark_tc": "星期一至五",
+        "stops": [
+          "SB15N20100",
+          "SB15N20200",
+          "SB15N11800",
+          "SB15N04250",
+          "SB15N10700",
+          "SB15N20300",
+          "SB15N11820"
+        ],
+        "type": [
+          "PET"
+        ]
+      },
+      {
         "bound": "I",
         "dest_en": "HONG KONG PALACE MUSEUM",
         "dest_tc": "香港故宮文化博物館",
@@ -87447,6 +87703,26 @@
         ]
       },
       {
+        "bound": "I",
+        "dest_en": "HONG KONG PALACE MUSEUM",
+        "dest_tc": "香港故宮文化博物館",
+        "orig_en": "YOHO MALL (YUEN LONG)",
+        "orig_tc": "元朗 形點",
+        "route": "PB4",
+        "service_type": "2",
+        "special_remark_en": "Normal",
+        "special_remark_tc": "星期一至五",
+        "stops": [
+          "SB15N06000",
+          "SB15N06300",
+          "SB15N01000",
+          "SB15N20100"
+        ],
+        "type": [
+          "PET"
+        ]
+      },
+      {
         "bound": "O",
         "dest_en": "YOHO MALL (YUEN LONG)",
         "dest_tc": "元朗 形點",
@@ -87461,6 +87737,26 @@
           "SB15N01000",
           "SB15N20600",
           "SB15N20700",
+          "SB15N06300",
+          "SB15N06000"
+        ],
+        "type": [
+          "PET"
+        ]
+      },
+      {
+        "bound": "O",
+        "dest_en": "YOHO MALL (YUEN LONG)",
+        "dest_tc": "元朗 形點",
+        "orig_en": "HONG KONG PALACE MUSEUM",
+        "orig_tc": "香港故宮文化博物館",
+        "route": "PB4",
+        "service_type": "2",
+        "special_remark_en": "Normal",
+        "special_remark_tc": "星期一至五",
+        "stops": [
+          "SB15N20100",
+          "SB15N01000",
           "SB15N06300",
           "SB15N06000"
         ],
@@ -135978,8 +136274,6 @@
         "stop_name_zh": "大欖隧道轉車站"
       },
       "TA45N10000": {
-        "lat": 22.413548,
-        "long": 114.02776,
         "stop_name_en": "TAI TONG",
         "stop_name_zh": "大棠"
       },
