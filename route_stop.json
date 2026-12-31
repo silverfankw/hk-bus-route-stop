@@ -78670,7 +78670,7 @@
           "TU70N11002",
           "TU06N10752",
           "WA14E10252",
-          "ON03W10002",
+          "ON03W10000",
           "CA07N51400",
           "CA07N53000",
           "CA07N53752",
@@ -78704,7 +78704,7 @@
           "TU70N11002",
           "TU06N10752",
           "WA14E10252",
-          "ON03W10002",
+          "ON03W10000",
           "CA07N51400",
           "CA07N53000",
           "CA07N53752",
@@ -86584,7 +86584,7 @@
           "TU06N10252",
           "TU06N10752",
           "WA14E10252",
-          "ON03W10002",
+          "ON03W10000",
           "CA07N51400",
           "CA07N53000",
           "CA07N53752",
@@ -106984,19 +106984,19 @@
       "CH19W10000": {
         "lat": 22.345076,
         "long": 114.190023,
-        "stop_name_en": "WING YUEN HOUSE|CHUK YUEN SOUTH  ESTATE",
+        "stop_name_en": "WING YUEN HOUSE|CHUK YUEN SOUTH  EST",
         "stop_name_zh": "竹園南邨榮園樓"
       },
       "CH19W10500": {
         "lat": 22.345145,
         "long": 114.189677,
-        "stop_name_en": "WING YUEN HOUSE|CHUK YUEN SOUTH  ESTATE",
+        "stop_name_en": "WING YUEN HOUSE|CHUK YUEN SOUTH  EST",
         "stop_name_zh": "竹園南邨榮園樓"
       },
       "CH19W11000": {
         "lat": 22.345066,
         "long": 114.189714,
-        "stop_name_en": "WING YUEN HOUSE|CHUK YUEN SOUTH  ESTATE",
+        "stop_name_en": "WING YUEN HOUSE|CHUK YUEN SOUTH  EST",
         "stop_name_zh": "竹園南邨榮園樓"
       },
       "CH20E09500": {
@@ -124818,8 +124818,6 @@
         "stop_name_zh": "家計會"
       },
       "ON03W10002": {
-        "lat": 22.445861,
-        "long": 114.022618,
         "stop_name_en": "FAMILY PLANNING|ASSOCIATION",
         "stop_name_zh": "家計會"
       },
