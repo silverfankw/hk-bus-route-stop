@@ -26287,8 +26287,8 @@
         "route": "X15",
         "stops": [
           "001195",
-          "003339",
           "001171",
+          "003339",
           "001032",
           "001136",
           "002568",
@@ -82885,8 +82885,8 @@
         "orig_tc": "大埔墟站",
         "route": "N64P",
         "service_type": "1",
-        "special_remark_en": "On 26/9/2026 mid-night only",
-        "special_remark_tc": "只於 26/9/2026 凌晨　提供服務",
+        "special_remark_en": "",
+        "special_remark_tc": "",
         "stops": [
           "TA10T10000",
           "WA09N10000",
